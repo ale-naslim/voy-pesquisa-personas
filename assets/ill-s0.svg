@@ -1,0 +1,28 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M119.212 33.0458H40.7885C31.5166 33.0458 24.0002 40.5622 24.0002 49.8341V110.012C24.0002 119.284 31.5166 126.801 40.7885 126.801H119.212C128.484 126.801 136 119.284 136 110.012V49.8341C136 40.5622 128.484 33.0458 119.212 33.0458Z" fill="url(#paint0_linear_2635_137)"/>
+<path d="M79.9938 44.2674C65.8974 44.2674 52.3987 48.0835 40.7169 54.9753L48.1155 70.8215H111.868L119.267 54.9753C107.585 48.0835 94.0863 44.2674 79.9899 44.2674H79.9938Z" fill="#E2CAFF"/>
+<mask id="mask0_2635_137" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="40" y="44" width="80" height="27">
+<path d="M79.9957 44.267C65.8992 44.267 52.4005 48.083 40.7188 54.9749L48.1173 70.8211H111.87L119.269 54.9749C107.587 48.083 94.0882 44.267 79.9917 44.267H79.9957Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_2635_137)">
+<path d="M129.994 108.553C153.194 108.553 172.002 89.7454 172.002 66.5449C172.002 43.3443 153.194 24.5365 129.994 24.5365C106.793 24.5365 87.9855 43.3443 87.9855 66.5449C87.9855 89.7454 106.793 108.553 129.994 108.553Z" fill="url(#paint1_radial_2635_137)"/>
+</g>
+<path d="M79.9944 47.5668V67.522" stroke="#1F301C" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75.9289 61.8264L79.9944 67.5228L84.0598 61.8264" stroke="#1F301C" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="paint0_linear_2635_137" x1="33.4771" y1="33.4021" x2="126.519" y2="126.444" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E2CAFF"/>
+<stop offset="0.01" stop-color="#E3C8FA"/>
+<stop offset="0.14" stop-color="#ECBDCD"/>
+<stop offset="0.27" stop-color="#F4B3AA"/>
+<stop offset="0.39" stop-color="#FAAD90"/>
+<stop offset="0.49" stop-color="#FDA981"/>
+<stop offset="0.58" stop-color="#FFA87C"/>
+</linearGradient>
+<radialGradient id="paint1_radial_2635_137" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(129.998 66.5449) rotate(-90) scale(42.0083 42.0083)">
+<stop offset="0.28" stop-color="#ADBEC4" stop-opacity="0.99"/>
+<stop offset="0.78" stop-color="#ADBEC4" stop-opacity="0.28"/>
+<stop offset="1" stop-color="#ADBEC4" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
